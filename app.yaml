@@ -5,6 +5,10 @@ handlers:
   static_files: public/index.html
   upload: public/index.html
 
+- url: /about
+  static_files: public/about.html
+  upload: public/about.html
+
 - url: /(.+)
   static_files: public/\1
   upload: public/(.+)
