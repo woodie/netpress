@@ -7,8 +7,7 @@
     "lint": "standard --fix src/*.js",
     "test": "vitest run --passWithNoTests",
     "check": "standard src/*.js && vitest run --passWithNoTests --reporter=dot",
-    "server": "./server.sh",
-    "deploy": "./deploy.sh"
+    "server": "./server.sh"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^3.1.2",
