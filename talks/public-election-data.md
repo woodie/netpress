@@ -20,12 +20,20 @@ Outline:
 
 1. The voter's question, and why it comes down to one fact: the precinct.
 2. What every county already publishes, directly or through the Statewide Database.
+   - Slide: Forest Glen, Trinity County. The Statewide Database's map is fit to Census blocks, since it serves
+     redistricting, so along Highway 36 its line follows the road and puts 11 homes in Indian Valley, a precinct in
+     another supervisor district. The county's own map and its address layer both put them in Ruth. Across Trinity the
+     two maps place 104 addresses differently, and the county's address layer sides with the county's map every time.
+     That's why a county's own current map beats the statewide copy, even when both have the same precincts.
+
+     ![Forest Glen: the county's precinct map against the Statewide Database's](images/trinity-forest-glen.webp)
 3. Three ways to build a lookup from it: street data, address points, and parcels, with Census ranges filling gaps.
 4. All 58 counties: a quick tour of who publishes what, sorted so a county can find its neighbors and its size.
 5. Demo: address in, precinct out, in the browser.
 6. How good is it, measured against each county's own addresses, and where the misses come from.
 7. Privacy by design: no voter data, no server, and the address never leaves the browser.
 8. The ask: publish current precincts and addresses as public layers, and street data where possible. Publishing once is less work than answering the same request every election.
+   - Idea: every county should publish live layers with current precincts and street data, so that 1) the people have access to accurate data, and 2) counties (and other entities) can then use the data safely (for both the user and the county: no database to get hacked) to inform and empower voters.
 9. Takeaway: do a little and get back a lot. One public layer can make a county's lookup exact for everyone.
 
 ## Why This Talk Matters
