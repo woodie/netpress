@@ -1,6 +1,7 @@
 // netpress "periodic table" homepage -- one entry per project, grouped into
 // families the way a real periodic table groups elements by shared
-// properties. Each entry links to its real github.com/woodie/<repo>.
+// properties. Each entry links to its real github.com/woodie/<repo>, or to
+// github.com/<owner>/<repo> when `repo` is an 'owner/repo' path.
 // `lang` is one LANGUAGES name, or an array of them (first one sets the
 // tile color; the legend filter matches any of them).
 
@@ -59,7 +60,7 @@ export const ELEMENTS = [
   {
     symbol: 'Sr',
     name: 'Street Ranges',
-    repo: 'street-ranges',
+    repo: 'usegis/precinct-lookup',
     family: 'apps',
     tier: 'highlight',
     lang: 'JS/TS',

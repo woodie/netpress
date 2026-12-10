@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { balancedCols, githubUrl, langColor, langLabel, langList, langMatches } from './helpers.js'
+import { balancedCols, githubPath, githubUrl, langColor, langLabel, langList, langMatches } from './helpers.js'
 
 describe('balancedCols', () => {
   it('returns n as-is when at or under the column cap', () => {
@@ -22,9 +22,27 @@ describe('balancedCols', () => {
   })
 })
 
+describe('githubPath', () => {
+  describe('with a bare repo name', () => {
+    it('puts it under woodie', () => {
+      expect(githubPath('humane-go')).toBe('woodie/humane-go')
+    })
+  })
+
+  describe('with an owner and repo', () => {
+    it('keeps the owner', () => {
+      expect(githubPath('usegis/precinct-lookup')).toBe('usegis/precinct-lookup')
+    })
+  })
+})
+
 describe('githubUrl', () => {
   it('builds a github.com/woodie/<repo> URL', () => {
     expect(githubUrl('humane-go')).toBe('https://github.com/woodie/humane-go')
+  })
+
+  it('builds a github.com/<owner>/<repo> URL', () => {
+    expect(githubUrl('usegis/precinct-lookup')).toBe('https://github.com/usegis/precinct-lookup')
   })
 })
 
