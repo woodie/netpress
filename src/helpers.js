@@ -11,8 +11,13 @@ export function balancedCols (n, maxCols = 3) {
   return Math.ceil(n / rows)
 }
 
+// A bare repo name is woodie's; an 'owner/repo' path lives elsewhere
+export function githubPath (repo) {
+  return repo.includes('/') ? repo : `woodie/${repo}`
+}
+
 export function githubUrl (repo) {
-  return `https://github.com/woodie/${repo}`
+  return `https://github.com/${githubPath(repo)}`
 }
 
 // An element's lang is one language name, or an array of them for a

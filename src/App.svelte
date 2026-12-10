@@ -1,6 +1,6 @@
 <script>
   import { LANGUAGES, FAMILIES, ELEMENTS } from './data.js'
-  import { balancedCols, githubUrl, langColor, langLabel, langList, langMatches } from './helpers.js'
+  import { balancedCols, githubPath, githubUrl, langColor, langLabel, langList, langMatches } from './helpers.js'
 
   // -- grid layout (static -- FAMILIES/ELEMENTS never change at runtime) --
   // Groups ELEMENTS by family in FAMILIES' own order (not ELEMENTS' raw
@@ -196,7 +196,7 @@
       <p class="detail-blurb">{activeElement.blurb}</p>
       <p class="detail-text">{activeElement.detail}</p>
       <a class="detail-link" href={githubUrl(activeElement.repo)} target="_blank" rel="noopener">
-        github.com/woodie/{activeElement.repo} &rarr;
+        github.com/{githubPath(activeElement.repo)} &rarr;
       </a>
     </div>
   </div>
