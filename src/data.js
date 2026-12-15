@@ -114,7 +114,7 @@ export const ELEMENTS = [
   {
     symbol: 'Np',
     name: 'Next Caltrain PWA',
-    repo: 'next-caltrain-pwa',
+    repo: 'netpresslabs/next-caltrain-pwa',
     family: 'apps',
     tier: 'standard',
     lang: 'JS/TS',
