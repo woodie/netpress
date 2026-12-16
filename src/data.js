@@ -16,6 +16,7 @@ export const LANGUAGES = [
   { name: 'Java', color: '#bd7f26' },
   { name: 'JS/TS', color: '#ffb700' },
   { name: 'Ruby', color: '#fb7185' },
+  { name: 'Rust', color: '#cb7b4d' },
   { name: 'Swift', color: '#ff6e55' }
 ]
 
@@ -195,6 +196,20 @@ export const ELEMENTS = [
       'this family: tests should read like plain sentences.'
   },
   {
+    symbol: 'Er',
+    name: 'expect-rust',
+    repo: 'netpresslabs/expect-rust',
+    family: 'testing',
+    tier: 'highlight',
+    lang: 'Rust',
+    blurb: 'Gomega-style matchers for Rust tests, on crates.io.',
+    detail:
+      'Assertions like expect(&size).to(equal("1 MB")), with failure ' +
+      'messages that read as a sentence and point at the line in your test. ' +
+      'No dependencies, works with plain #[test] functions, and a Matcher ' +
+      'trait for your own.'
+  },
+  {
     symbol: 'Kt',
     name: 'kotidy',
     repo: 'kotidy',
@@ -285,8 +300,8 @@ export const ELEMENTS = [
       'Sizes come straight from Apple\'s ByteCountFormatter, so they match ' +
       'Finder exactly ("4.1 MB"). Relative dates use Rails ActionView\'s ' +
       'wording ("about 3 hours ago") and handle the future too ("in 3 ' +
-      'minutes"). The reference for the Go, Ruby, Kotlin and TypeScript ' +
-      'versions; used by zouk.'
+      'minutes"). The reference for the Go, Ruby, Kotlin, TypeScript and ' +
+      'Rust versions; used by zouk.'
   },
   {
     symbol: 'Hk',
@@ -313,6 +328,19 @@ export const ELEMENTS = [
       'The same rules again, for the browser, with no dependencies. Written ' +
       'for lambada\'s scan page, which formats every size and age with it; ' +
       'tested with Vitest\'s nested tree output.'
+  },
+  {
+    symbol: 'Hu',
+    name: 'humane-rust',
+    repo: 'netpresslabs/humane-rust',
+    family: 'libraries',
+    tier: 'highlight',
+    lang: 'Rust',
+    blurb: 'Finder-style file sizes and Rails-style relative dates, in Rust.',
+    detail:
+      'The same rules again, on the standard library\'s SystemTime, with no ' +
+      'dependencies. Published on crates.io, with specs written in ' +
+      'expect-rust and run by rsspec\'s nested describe/context/it output.'
   },
 
   // -- Infrastructure & Services ---------------------------------------
