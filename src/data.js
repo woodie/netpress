@@ -59,6 +59,20 @@ export const ELEMENTS = [
       'A real-world check on humane-swift, with test output from xctidy.'
   },
   {
+    symbol: 'Ru',
+    name: 'cujo',
+    repo: 'netpresslabs/cujo',
+    family: 'apps',
+    tier: 'highlight',
+    lang: 'Rust',
+    blurb: 'A command-line client for scan servers.',
+    detail:
+      'The terminal partner to zouk and huck: cujo lists the scans, and ' +
+      'cujo move brings them all to ~/Downloads and clears the server. ' +
+      'A real-world check on humane-rust, with specs in rsspec and ' +
+      'expect-rust.'
+  },
+  {
     symbol: 'Sr',
     name: 'Street Ranges',
     repo: 'usegis/precinct-lookup',
