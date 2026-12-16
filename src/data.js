@@ -196,7 +196,7 @@ export const ELEMENTS = [
       'this family: tests should read like plain sentences.'
   },
   {
-    symbol: 'Er',
+    symbol: 'Eu',
     name: 'expect-rust',
     repo: 'netpresslabs/expect-rust',
     family: 'testing',
