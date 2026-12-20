@@ -5,12 +5,14 @@ published to GitHub Pages on every push to `main`. This repo is public, so these
 
 ## How the tiles are named
 
-- Each tile has a two-letter symbol, and the second letter usually names the language: g for Go, s for Swift,
-  k for Kotlin, t for TypeScript, r for Ruby, u for Rust (humane-go is Hg, humane-rust is Hu).
-- The scan clients are R plus their language letter: Rk (Huck), Rs (Zouk), Ru (cujo).
-- With Rust on the page, a few symbols read wrong: Rs (Zouk, Swift) looks like a `.rs` Rust file, Rt (rutidy, Ruby)
-  reads as Rust, and Nr is used twice (Next Caltrain React and nanoserver-ruby). Ideas from 2026-12-17: Zouk as Zk,
-  nanoserver-ruby as Nb. Not decided.
+- Each tile has a two-letter symbol. In the humane family and Next Caltrain, the second letter usually names the
+  language: g for Go, s for Swift, k for Kotlin, t for TypeScript, b for Ruby, u for Rust (humane-ruby is Hb,
+  humane-rust is Hu).
+- The scan clients are named for themselves: Cj (cujo), Hc (Huck), Zu (Zouk).
+- Precinct Lookup (Pl, the web app) and Street Ranges (Sr, the data and npm package) are two tiles for one repo,
+  usegis/precinct-lookup.
+- Still open: Nr is used twice (Next Caltrain React and nanoserver-ruby; Nb is an idea for the second), and Rt
+  (rutidy, Ruby) reads as Rust.
 
 ## Curating the page (later)
 

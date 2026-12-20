@@ -23,70 +23,14 @@ export const LANGUAGES = [
 export const FAMILIES = [
   { id: 'apps', name: 'Apps', color: '#fbbf24' },
   { id: 'testing', name: 'Testing', color: '#22d3ee' },
-  { id: 'infra', name: 'Infrastructure', color: '#a78bfa' },
   { id: 'libraries', name: 'Libraries', color: '#34d399' },
+  { id: 'infra', name: 'Infrastructure', color: '#a78bfa' },
   { id: 'contrib', name: 'Contributions', color: '#fb7185' }
 ]
 
 export const ELEMENTS = [
 
   // -- Apps -----------------------------------------------------------
-  {
-    symbol: 'Rk',
-    name: 'Huck',
-    repo: 'huck',
-    family: 'apps',
-    tier: 'highlight',
-    lang: 'Kotlin',
-    blurb: 'A Windows and macOS desktop client for scan servers.',
-    detail:
-      'The Kotlin partner to zouk, with a Windows installer and a signed, ' +
-      'notarized macOS package. A real-world check on humane-kotlin; its ' +
-      'tests drove kwick and use kotidy for their output.'
-  },
-  {
-    symbol: 'Rs',
-    name: 'Zouk',
-    repo: 'zouk',
-    family: 'apps',
-    tier: 'highlight',
-    lang: 'Swift',
-    blurb: 'A macOS desktop client for scan servers.',
-    detail:
-      'The Swift partner to huck. A signed, notarized installer (brew ' +
-      'install --cask zouk), so a non-technical family member can just ' +
-      'double-click it. ' +
-      'A real-world check on humane-swift, with test output from xctidy.'
-  },
-  {
-    symbol: 'Ru',
-    name: 'cujo',
-    repo: 'netpresslabs/cujo',
-    family: 'apps',
-    tier: 'highlight',
-    lang: 'Rust',
-    blurb: 'A command-line client for scan servers.',
-    detail:
-      'The terminal partner to zouk and huck: cujo lists the scans, and ' +
-      'cujo move brings them all to ~/Downloads and clears the server. ' +
-      'A real-world check on humane-rust, with specs in rsspec and ' +
-      'expect-rust.'
-  },
-  {
-    symbol: 'Sr',
-    name: 'Street Ranges',
-    repo: 'usegis/precinct-lookup',
-    family: 'apps',
-    tier: 'highlight',
-    lang: 'JS/TS',
-    blurb: 'A street address to a voter precinct, right in the browser.',
-    detail:
-      'Street ranges built from public data turn a street address into a ' +
-      'precinct. The lookup runs in the browser from static files, so it needs ' +
-      'no API call and the address never leaves the device. A sample app covers ' +
-      'San Francisco, San Mateo and Santa Clara Counties and renders a map of ' +
-      'each precinct.'
-  },
   {
     symbol: 'Ns',
     name: 'Next Caltrain Swift',
@@ -151,6 +95,60 @@ export const ELEMENTS = [
       'Hand-built UI for a J2ME MIDlet, back when "low-level" meant drawing ' +
       'your own layout on a tiny display buffer with no framework and no ' +
       'autocomplete to lean on. Kind of wild to look back on now.'
+  },
+  {
+    symbol: 'Pl',
+    name: 'Precinct Lookup',
+    repo: 'usegis/precinct-lookup',
+    family: 'apps',
+    tier: 'highlight',
+    lang: 'JS/TS',
+    blurb: 'Type a California address, see the voter precinct on a map.',
+    detail:
+      'The web app at lookup.usegis.org, covering all 58 California counties. ' +
+      'The lookup runs in the browser from static files, so the address never ' +
+      'leaves the device. Built on Street Ranges.'
+  },
+  {
+    symbol: 'Cj',
+    name: 'cujo',
+    repo: 'netpresslabs/cujo',
+    family: 'apps',
+    tier: 'highlight',
+    lang: 'Rust',
+    blurb: 'A command-line client for scan servers.',
+    detail:
+      'The terminal partner to zouk and huck: cujo lists the scans, and ' +
+      'cujo move brings them all to ~/Downloads and clears the server. ' +
+      'A real-world check on humane-rust, with specs in rsspec and ' +
+      'expect-rust.'
+  },
+  {
+    symbol: 'Hc',
+    name: 'Huck',
+    repo: 'huck',
+    family: 'apps',
+    tier: 'highlight',
+    lang: 'Kotlin',
+    blurb: 'A Windows and macOS desktop client for scan servers.',
+    detail:
+      'The Kotlin partner to zouk, with a Windows installer and a signed, ' +
+      'notarized macOS package. A real-world check on humane-kotlin; its ' +
+      'tests drove kwick and use kotidy for their output.'
+  },
+  {
+    symbol: 'Zu',
+    name: 'Zouk',
+    repo: 'zouk',
+    family: 'apps',
+    tier: 'highlight',
+    lang: 'Swift',
+    blurb: 'A macOS desktop client for scan servers.',
+    detail:
+      'The Swift partner to huck. A signed, notarized installer (brew ' +
+      'install --cask zouk), so a non-technical family member can just ' +
+      'double-click it. ' +
+      'A real-world check on humane-swift, with test output from xctidy.'
   },
 
   // -- Testing & Dev Tools ---------------------------------------------
@@ -275,9 +273,9 @@ export const ELEMENTS = [
       'same architecture as gorderly and kotidy.'
   },
 
-  // -- Humane -------------------------------------------------------------
+  // -- Libraries -----------------------------------------------------------
   {
-    symbol: 'Hr',
+    symbol: 'Hb',
     name: 'humane-ruby',
     repo: 'humane-ruby',
     family: 'libraries',
@@ -356,8 +354,22 @@ export const ELEMENTS = [
       'dependencies. Published on crates.io, with specs written in ' +
       'expect-rust and run by rsspec\'s nested describe/context/it output.'
   },
+  {
+    symbol: 'Sr',
+    name: 'Street Ranges',
+    repo: 'usegis/precinct-lookup',
+    family: 'libraries',
+    tier: 'highlight',
+    lang: 'JS/TS',
+    blurb: 'A street address to a voter precinct, as an npm package and open data.',
+    detail:
+      'Compact street ranges and precinct outlines, built from public data for ' +
+      'all 58 California counties. The precinct-lookup package reads them right ' +
+      'in the browser, from any static host, with no API or database. The ' +
+      'library behind Precinct Lookup.'
+  },
 
-  // -- Infrastructure & Services ---------------------------------------
+  // -- Infrastructure ---------------------------------------------
   {
     symbol: 'Sc',
     name: 'scandalous',
