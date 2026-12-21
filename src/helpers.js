@@ -17,7 +17,7 @@ export function githubPath (repo) {
 }
 
 export function githubUrl (repo) {
-  return `https://github.com/${githubPath(repo)}`
+  return `https://github.com/${githubPath(repo)}#readme`
 }
 
 // An element's lang is one language name, or an array of them for a

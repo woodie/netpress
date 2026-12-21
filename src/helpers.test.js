@@ -38,11 +38,11 @@ describe('githubPath', () => {
 
 describe('githubUrl', () => {
   it('builds a github.com/woodie/<repo> URL', () => {
-    expect(githubUrl('humane-go')).toBe('https://github.com/woodie/humane-go')
+    expect(githubUrl('humane-go')).toBe('https://github.com/woodie/humane-go#readme')
   })
 
   it('builds a github.com/<owner>/<repo> URL', () => {
-    expect(githubUrl('usegis/precinct-lookup')).toBe('https://github.com/usegis/precinct-lookup')
+    expect(githubUrl('usegis/precinct-lookup')).toBe('https://github.com/usegis/precinct-lookup#readme')
   })
 })
 
