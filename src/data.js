@@ -97,17 +97,18 @@ export const ELEMENTS = [
       'autocomplete to lean on. Kind of wild to look back on now.'
   },
   {
-    symbol: 'Pl',
-    name: 'Precinct Lookup',
-    repo: 'usegis/precinct-lookup',
+    symbol: 'Cl',
+    name: 'California Lookup',
+    repo: 'usegis/lookup',
     family: 'apps',
     tier: 'highlight',
     lang: 'JS/TS',
     blurb: 'Type a California address, see the voter precinct on a map.',
     detail:
-      'The web app at lookup.usegis.org, covering all 58 California counties. ' +
+      'The web app at lookup.usegis.org, covering all 58 California counties, ' +
+      'with Washoe County, Nevada, and Yuma County, Arizona, for testing. ' +
       'The lookup runs in the browser from static files, so the address never ' +
-      'leaves the device. Built on Street Ranges.'
+      'leaves the device. Built on Precinct Lookup.'
   },
   {
     symbol: 'Cj',
@@ -355,18 +356,18 @@ export const ELEMENTS = [
       'expect-rust and run by rsspec\'s nested describe/context/it output.'
   },
   {
-    symbol: 'Sr',
-    name: 'Street Ranges',
+    symbol: 'Pl',
+    name: 'Precinct Lookup',
     repo: 'usegis/precinct-lookup',
     family: 'libraries',
     tier: 'highlight',
     lang: 'JS/TS',
-    blurb: 'A street address to a voter precinct, as an npm package and open data.',
+    blurb: 'A street address to a voter precinct, as an npm package reading open data.',
     detail:
       'Compact street ranges and precinct outlines, built from public data for ' +
       'all 58 California counties. The precinct-lookup package reads them right ' +
       'in the browser, from any static host, with no API or database. The ' +
-      'library behind Precinct Lookup.'
+      'library behind California Lookup.'
   },
 
   // -- Infrastructure ---------------------------------------------
