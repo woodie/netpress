@@ -369,6 +369,20 @@ export const ELEMENTS = [
       'in the browser, from any static host, with no API or database. The ' +
       'library behind California Lookup.'
   },
+  {
+    symbol: 'St',
+    name: 'Street Convert',
+    repo: 'usegis/convert',
+    family: 'libraries',
+    tier: 'highlight',
+    lang: 'JS/TS',
+    blurb: 'A huge street extract to a file small enough to email, in the browser or with npx.',
+    detail:
+      'Turns an SGMJ001 street extract, which lists every address in a county ' +
+      'with its precinct, into short street ranges: 60 MB down to under 1 MB. ' +
+      'It runs at usegis.org/convert, where the file never leaves the ' +
+      'computer, or as the npm command sgmj001-to-dims. Tested with penultimate.'
+  },
 
   // -- Infrastructure ---------------------------------------------
   {
