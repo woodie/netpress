@@ -31,6 +31,10 @@ Outline:
 4. All 58 counties: a quick tour of who publishes what, sorted so a county can find its neighbors and its size.
 5. Demo: address in, precinct out, in the browser.
 6. How good is it, measured against each county's own addresses, and where the misses come from.
+   - Slide: "Out of County". A county's street list can include addresses it marks as outside the county, still with a
+     precinct number beside them. Read only the address and the precinct, and a lookup claims a neighbor's homes. So read
+     that column too, skip those rows, and let the county next door answer. An official list still has to be read
+     carefully, and only checking both sides of a county line shows the mistake.
 7. Privacy by design: no voter data, no server, and the address never leaves the browser.
 8. The ask: publish current precincts and addresses as public layers, and street data where possible. Publishing once is less work than answering the same request every election.
    - Idea: every county should publish live layers with current precincts and street data, so that 1) the people have access to accurate data, and 2) counties (and other entities) can then use the data safely (for both the user and the county: no database to get hacked) to inform and empower voters.
