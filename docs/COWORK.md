@@ -4,7 +4,7 @@ The netpress.com homepage: a periodic table of Woodie's projects, from `src/data
 published to GitHub Pages on every push to `main`. This repo is public, so these notes cover the page and its plans.
 
 The page is plain JavaScript in `src/main.js`. It was a Svelte component until 2026-12-26, which added more than it saved.
-Keep it without a framework.
+The aim is the world's simplest portfolio (Woodie), so no framework, and changes go straight to `main` with no issue or PR.
 
 ## How the tiles are named
 
