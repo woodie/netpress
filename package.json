@@ -10,9 +10,7 @@
     "server": "./server.sh"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "^3.1.2",
     "standard": "^17.1.2",
-    "svelte": "^4.2.19",
     "vite": "^5.4.11",
     "vitest": "^4.1.10"
   },

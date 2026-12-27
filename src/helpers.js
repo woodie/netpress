@@ -42,3 +42,8 @@ export function langMatches (elLang, lang) {
 export function langLabel (lang) {
   return langList(lang).join(' · ')
 }
+
+// Lets the text in data.js hold & and <
+export function escapeHtml (text) {
+  return text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
+}

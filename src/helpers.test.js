@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { balancedCols, githubPath, githubUrl, langColor, langLabel, langList, langMatches } from './helpers.js'
+import { balancedCols, escapeHtml, githubPath, githubUrl, langColor, langLabel, langList, langMatches } from './helpers.js'
 
 describe('balancedCols', () => {
   it('returns n as-is when at or under the column cap', () => {
@@ -100,5 +100,11 @@ describe('langLabel', () => {
   it('lists every language', () => {
     expect(langLabel(['Go', 'JS/TS'])).toBe('Go · JS/TS')
     expect(langLabel('Swift')).toBe('Swift')
+  })
+})
+
+describe('escapeHtml', () => {
+  it('keeps code in a description as text', () => {
+    expect(escapeHtml('expect(&size), Array<Int>')).toBe('expect(&amp;size), Array&lt;Int>')
   })
 })

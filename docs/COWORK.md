@@ -3,6 +3,9 @@
 The netpress.com homepage: a periodic table of Woodie's projects, from `src/data.js`, built into `public/` and
 published to GitHub Pages on every push to `main`. This repo is public, so these notes cover the page and its plans.
 
+The page is plain JavaScript in `src/main.js`. It was a Svelte component until 2026-12-26, which added more than it saved.
+Keep it without a framework.
+
 ## How the tiles are named
 
 - Each tile has a two-letter symbol. In the humane family and Next Caltrain, the second letter usually names the
