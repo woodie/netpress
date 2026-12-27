@@ -1,9 +1,9 @@
 # netpress - working notes
 
-The netpress.com homepage: a periodic table of Woodie's projects, from `src/data.js`, built into `public/` and
+The netpress.com homepage: a periodic table of Woodie's projects, from `src/data.ts`, built into `public/` and
 published to GitHub Pages on every push to `main`. This repo is public, so these notes cover the page and its plans.
 
-The page is plain JavaScript in `src/main.js`. It was a Svelte component until 2026-12-26, which added more than it saved.
+The page is TypeScript in `src/main.ts`, with Vitest specs in `spec/`. It was a Svelte component until 2026-12-26, which added more than it saved.
 The aim is the world's simplest portfolio (Woodie), so no framework, and changes go straight to `main` with no issue or PR.
 
 ## How the tiles are named

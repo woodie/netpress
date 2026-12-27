@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { balancedCols, escapeHtml, githubPath, githubUrl, langColor, langLabel, langList, langMatches } from './helpers.js'
+import { balancedCols, escapeHtml, githubPath, githubUrl, langColor, langLabel, langList, langMatches } from '../src/helpers.ts'
 
 describe('balancedCols', () => {
   it('returns n as-is when at or under the column cap', () => {

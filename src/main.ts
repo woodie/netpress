@@ -1,9 +1,9 @@
-import { LANGUAGES, FAMILIES, ELEMENTS } from './data.js'
-import { balancedCols, escapeHtml, githubPath, githubUrl, langColor, langLabel, langList, langMatches } from './helpers.js'
+import { LANGUAGES, FAMILIES, ELEMENTS, type Family, type Project } from './data.ts'
+import { balancedCols, escapeHtml, githubPath, githubUrl, langColor, langLabel, langList, langMatches } from './helpers.ts'
 
 const CLOSE_AFTER = 5000
 
-const app = document.getElementById('app')
+const app = document.getElementById('app')!
 
 function legendHtml () {
   const cols = balancedCols(LANGUAGES.length, 4)
@@ -16,7 +16,7 @@ function legendHtml () {
   }).join('')
 }
 
-function tileHtml (el, family, num) {
+function tileHtml (el: Project, family: Family, num: number) {
   return `
     <button type="button" class="element tier-${el.tier}" title="${el.name}"
       style="--card-color:${langColor(el.lang)};--fam-color:${family.color}"
@@ -41,7 +41,7 @@ function gridHtml () {
   }).join('')
 }
 
-function detailHtml (el) {
+function detailHtml (el: Project) {
   return `
     <div class="detail-inner">
       <div class="detail-symbol">${el.symbol}</div>
@@ -61,16 +61,20 @@ app.innerHTML = `
   <div id="grid">${gridHtml()}</div>
   <div id="detail"></div>`
 
-const legendItems = app.querySelectorAll('.legend-item')
-const tiles = app.querySelectorAll('.element')
-const drawer = document.getElementById('detail')
+const legendItems = app.querySelectorAll<HTMLElement>('.legend-item')
+const tiles = app.querySelectorAll<HTMLElement>('.element')
+const drawer = document.getElementById('detail')!
+
+function projectOf (tile: HTMLElement): Project {
+  return ELEMENTS[Number(tile.dataset.index)]
+}
 
 // Hovering a language highlights its tiles; clicking keeps them highlighted for 5 seconds.
-let filterTimer = null
+let filterTimer: number | undefined
 
-function showFilter (key) {
+function showFilter (key: string) {
   tiles.forEach((tile) => {
-    const matches = langMatches(ELEMENTS[tile.dataset.index].lang, key)
+    const matches = langMatches(projectOf(tile).lang, key)
     tile.classList.toggle('filter-highlight', matches)
     tile.classList.toggle('filter-muted', !matches)
   })
@@ -81,18 +85,18 @@ function clearFilter () {
   legendItems.forEach((item) => item.classList.remove('locked'))
 }
 
-function lockFilter (key) {
+function lockFilter (key: string) {
   clearTimeout(filterTimer)
   showFilter(key)
   legendItems.forEach((item) => item.classList.toggle('locked', item.dataset.key === key))
-  filterTimer = setTimeout(() => {
+  filterTimer = window.setTimeout(() => {
     clearFilter()
-    filterTimer = null
+    filterTimer = undefined
   }, CLOSE_AFTER)
 }
 
 legendItems.forEach((item) => {
-  const key = item.dataset.key
+  const key = item.dataset.key!
   item.addEventListener('mouseenter', () => { if (!filterTimer) showFilter(key) })
   item.addEventListener('mouseleave', () => { if (!filterTimer) clearFilter() })
   item.addEventListener('click', () => lockFilter(key))
@@ -104,8 +108,8 @@ legendItems.forEach((item) => {
 })
 
 // Clicking a tile opens the drawer. It closes after 5 seconds, unless the mouse is over the tile or the drawer.
-let selected = null
-let drawerTimer = null
+let selected: HTMLElement | undefined
+let drawerTimer: number | undefined
 
 function keepDrawerOpen () {
   clearTimeout(drawerTimer)
@@ -113,20 +117,20 @@ function keepDrawerOpen () {
 
 function closeDrawerSoon () {
   clearTimeout(drawerTimer)
-  drawerTimer = setTimeout(() => drawer.classList.remove('open'), CLOSE_AFTER)
+  drawerTimer = window.setTimeout(() => drawer.classList.remove('open'), CLOSE_AFTER)
 }
 
-function fillDrawer (el) {
+function fillDrawer (el: Project) {
   drawer.style.setProperty('--card-color', langColor(el.lang))
-  drawer.style.setProperty('--fam-color', FAMILIES.find((family) => family.id === el.family).color)
+  drawer.style.setProperty('--fam-color', FAMILIES.find((family) => family.id === el.family)!.color)
   drawer.innerHTML = detailHtml(el)
 }
 
-function select (tile) {
+function select (tile: HTMLElement) {
   if (selected) selected.classList.remove('active')
   selected = tile
   tile.classList.add('active')
-  fillDrawer(ELEMENTS[tile.dataset.index])
+  fillDrawer(projectOf(tile))
   drawer.classList.add('open')
   // A tap on a phone has no mouseleave, so start the timer here too
   closeDrawerSoon()

@@ -10,7 +10,29 @@
 // well against this page's near-black background. Any result that still
 // landed too dark (below ~32% lightness) got lifted to a legible mid-tone.
 // source hexes: https://github.com/ozh/github-colors (mirrors linguist's languages.yml)
-export const LANGUAGES = [
+export interface Language {
+  name: string
+  color: string
+}
+
+export interface Family {
+  id: string
+  name: string
+  color: string
+}
+
+export interface Project {
+  symbol: string
+  name: string
+  repo: string
+  family: string
+  tier: 'highlight' | 'standard' | 'minor'
+  lang: string | string[]
+  blurb: string
+  detail: string
+}
+
+export const LANGUAGES: Language[] = [
   { name: 'Go', color: '#22d3ee' },
   { name: 'Kotlin', color: '#8b5de1' },
   { name: 'Java', color: '#bd7f26' },
@@ -20,7 +42,7 @@ export const LANGUAGES = [
   { name: 'Swift', color: '#ff6e55' }
 ]
 
-export const FAMILIES = [
+export const FAMILIES: Family[] = [
   { id: 'apps', name: 'Apps', color: '#fbbf24' },
   { id: 'testing', name: 'Testing', color: '#22d3ee' },
   { id: 'libraries', name: 'Libraries', color: '#34d399' },
@@ -28,7 +50,7 @@ export const FAMILIES = [
   { id: 'contrib', name: 'Contributions', color: '#fb7185' }
 ]
 
-export const ELEMENTS = [
+export const ELEMENTS: Project[] = [
 
   // -- Apps -----------------------------------------------------------
   {
