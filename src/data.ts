@@ -147,7 +147,7 @@ export const ELEMENTS: Project[] = [
       'expect-rust.'
   },
   {
-    symbol: 'Hc',
+    symbol: 'Hk',
     name: 'Huck',
     repo: 'huck',
     family: 'apps',
@@ -160,7 +160,7 @@ export const ELEMENTS: Project[] = [
       'tests drove kwick and use kotidy for their output.'
   },
   {
-    symbol: 'Zu',
+    symbol: 'Zk',
     name: 'Zouk',
     repo: 'zouk',
     family: 'apps',
